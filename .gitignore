@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Materiale grezzo scaricato: NON va nella repo (contiene nomi di persone; vedi CLAUDE.md §6)
+raw/
+fonti/raw/
+*.html
+*.pdf
+
+# Ambiente locale
+.env
+.venv/
+.DS_Store
