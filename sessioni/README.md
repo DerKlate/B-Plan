@@ -43,3 +43,4 @@ Esito: ☐ consolidato (data) · ☐ solo sessione (nessuna modifica al brain)
 | Sessione | Data | Tema | Esito |
 |---|---|---|---|
 | [S001](2026-12-15_S001_fondazione.md) | 15/12/2026 | Fondazione del progetto e prima raccolta delle fonti | consolidato (creazione del brain) |
+| [S002](2026-12-15_S002_area-sso.md) | 15/12/2026 | Accesso all'area riservata (SSO) | solo sessione |

@@ -86,4 +86,9 @@ Prefissi:
 
 ## INT · Fonti interne (area SSO)
 
-Nessuna per ora. L'accesso sarà concesso dall'utente. Valgono le regole del CLAUDE.md §6.
+Valgono le regole del CLAUDE.md §6: nella repo entrano solo sintesi aggregate e non identificative, con conferma dell'utente. Gli URL interni non si pubblicano.
+
+| ID | Fonte | Stato | Note di accesso |
+|---|---|---|---|
+| INT01 | Sito Google interno "processicnos" (dominio cnosfap.net): presentazione dell'associazione e processi. Indicato dall'utente in S002 come la fonte con i contenuti "importanti" | da leggere: non raggiungibile | Richiede il login SSO. Non è leggibile dal connettore Drive (le pagine di Google Sites non si esportano e il file del sito non compare nella ricerca). Non è raggiungibile dalla rete dell'ambiente |
+| INT02 | Drive condiviso "Area Progettazione" (progetto IA a sostegno dell'inclusione, materiali per formatori) | accessibile col connettore Drive, non ancora letto | Alcuni file contengono dati personali (diari dei docenti, elenchi): non vanno letti né citati se non in forma aggregata |
